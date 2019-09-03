@@ -2,7 +2,7 @@
 
 * First project
 * Team of **2** Dev
-* With **Unity**
+* made With **Unity**
 * Local Multiplayer
 * Versus/racer
 * **2019**
