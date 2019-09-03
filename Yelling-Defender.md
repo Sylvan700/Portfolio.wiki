@@ -5,6 +5,6 @@
 * made With **Unity**
 * Score game
 * **Guitar-hero** control-like
-**2019**
+* **2019**
 
 **[Itch.io page](https://lowthyst.itch.io/yelling-defender)**
