@@ -1,6 +1,7 @@
 ![](https://img.itch.zone/aW1hZ2UvNDI4OTczLzIxNDUwNDAuanBn/original/aI8Zjz.jpg)
 
 * First project
+* Team of **2** Dev
 * With **Unity**
 * Local Multiplayer
 * Versus/racer
