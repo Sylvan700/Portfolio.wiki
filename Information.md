@@ -6,5 +6,5 @@ Here's some quick information about me.
 * [My DeviantArt](https://www.deviantart.com/broocko/about#about)
 
 
-I'm a rookie but a do my best!
+I'm a rookie but I do my best!
 
