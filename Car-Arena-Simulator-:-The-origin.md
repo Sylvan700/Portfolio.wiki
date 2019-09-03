@@ -4,7 +4,7 @@
 * First project
 * prototype
 * Team of **2** Dev
-* made With **Unity**
+* made with **Unity**
 * Local Multiplayer
 * Versus/racer
 * **2019**
