@@ -2,8 +2,8 @@
 
 # 
 * GameJam game made in 2 days
-* Team of **4**, 2 dev & 2 artist. I was a dev on the project
-* made With **Unity**
+* Team of **4**. 2 dev & 2 artist. I was a dev on the project
+* made with **Unity**
 * Score game
 * **Guitar-hero** control-like
 * **2019**
