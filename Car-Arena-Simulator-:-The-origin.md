@@ -1,7 +1,7 @@
 ![](https://img.itch.zone/aW1hZ2UvNDI4OTczLzIxNDUwNDAuanBn/original/aI8Zjz.jpg)
 
 * First project
-* GameJam
+* prototype
 * Team of **2** Dev
 * made With **Unity**
 * Local Multiplayer
