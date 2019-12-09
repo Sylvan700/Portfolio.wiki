@@ -2,7 +2,7 @@
 # 
 * Project made in 6 weeks
 * Team of **5**. 3 dev & 2 artists. I was a dev on the project
-* made with Unity
+* made with **Unity**
 * **Stealth game** in **VR**
 * **2019**
 
