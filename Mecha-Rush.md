@@ -9,4 +9,5 @@
 *  2020
 
 [Itch.io page](https://mrknight.itch.io/mecha-rush)
+
 [Global Game Jam page](https://globalgamejam.org/2020/games/mecha-rush-4)
